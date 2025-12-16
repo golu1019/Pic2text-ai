@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b3d2e;
+  color: #fff;
+  text-align: center;
+}
+
+.hero {
+  padding: 40px 20px;
+}
+
+.hero span {
+  color: #00ff88;
+}
+
+.tool {
+  padding: 20px;
+}
+
+input, textarea, button {
+  width: 90%;
+  max-width: 400px;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  display: block;
+}
+
+textarea {
+  height: 150px;
+}
+
+button {
+  background: #00ff88;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.actions button {
+  width: 120px;
+  display: inline-block;
+  margin: 5px;
+}
+
+#loader {
+  display: none;
+  margin: 10px;
+}
+
+footer {
+  font-size: 12px;
+  opacity: 0.7;
+  padding: 20px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pic2Text AI 🎄</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero">
+  <h1>Pic2Text<span>AI</span> 🎄</h1>
+  <p>Image to Text OCR • Christmas Edition</p>
+</section>
+
+<section class="tool">
+  <input type="file" id="imageInput" accept="image/*">
+
+  <button onclick="scanImage()">Scan Image</button>
+
+  <div id="loader">Scanning...</div>
+
+  <textarea id="result" placeholder="Extracted text will appear here..."></textarea>
+
+  <div class="actions">
+    <button onclick="copyText()">Copy</button>
+    <button onclick="downloadTXT()">TXT</button>
+    <button onclick="downloadPDF()">PDF</button>
+  </div>
+</section>
+
+<footer>
+  © 2025 Pic2Text AI • Free OCR
+</footer>
+
+<!-- LIBRARIES -->
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- YOUR SCRIPT -->
+<script src="script.js"></script>
+</body>
+</html>
